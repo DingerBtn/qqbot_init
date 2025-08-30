@@ -1,0 +1,10 @@
+[project]
+name = "qqbot-init"
+version = "0.0.1"
+description = "一个开箱即用qq机器人的模板"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "qq-botpy>=1.2.1",
+    "requests>=2.32.5",
+]
